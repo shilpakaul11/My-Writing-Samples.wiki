@@ -70,8 +70,8 @@ graph TD
 
     %% 4. Delivery Layer
     subgraph Delivery_Layer ["4. OMNICHANNEL DELIVERY"]
-        D1["Developer Portal <br> API Reference"]
-        D2["Help Center <br> Web Guides"]
+        D1["Developer Portal"]
+        D2["Help Center"]
         D3["In-App AI Chatbot"]
     end
     class D1,D2,D3 output;
