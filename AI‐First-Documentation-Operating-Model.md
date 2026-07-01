@@ -1,6 +1,38 @@
 Work in progress
 
-The AI-First Documentation operating model shifts technical documentation from static content production to an orchestrated data ecosystem. Instead of writing from scratch and manually tracking updates, the framework utilizes an automated pipeline where software changes trigger content updates, and technical writers shift roles to become Content Architects and Quality Governors.
+An AI-First Documentation Operating Model completely flips the traditional, manual documentation pipeline. Instead of technical writers manually interviewing engineers, drafting articles from scratch, and individually tagging files for reuse, AI agents handle the volume execution layer, while humans act as high-value architects, editors, and strategic governors.
+# 1. The Ingestion Layer
+Instead of waiting for an update request, the documentation pipeline is tied directly to engineering infrastructure (GitHub, GitLab, Jira). When an issue is closed or code is merged to a staging branch, the changes act as a direct trigger to the AI system.
+
+# 2. The AI Processing Engine
+**Context Assembly:** AI agents parse the difference in the code payload (git diffs), product requirements document (PRD) notes, and OpenAPI/Swagger specifications.
+
+**Automated Drafting:** The engine leverages a RAG (Retrieval-Augmented Generation) framework to auto-generate baseline tutorials, release logs, and technical references tailored to the application's current state.
+
+# 3. Human-in-the-Loop (HITL) Governance Matrix
+To scale content generation without introducing technical hallucinations, inaccuracies, or compliance breaks, updates are passed through a strict Content Risk Tiering Gate.
+
+* Tier 1 (Low Risk): Minor wording changes, typos, or button layout renames bypass human review queues. If automated syntax and styling tests pass, updates automatically publish.
+
+* Tier 2 (Medium Risk): Standard user task instructions or functional walkthroughs are drafted by AI, but require a technical writer to verify flow clarity, user tone, and accuracy in a staging site.
+
+* Tier 3 (High Risk): Security adjustments, core API specifications, or compliance standards are co-authored. The writing team orchestrates explicit technical sign-offs from senior engineering and product managers.
+
+# 3. Information Architecture & The Micro-Content Model
+Traditional monolithic support pages do not scale well in an AI environment. Content must be decoupled into independent, semantic Micro-Content units:
+
+* Concept: Explains the high-level architecture ("What is the API Gateway?").
+
+* Task: Step-by-step instructions focused on one exact user target ("How do I provision OAuth tokens?").
+
+* Reference: Structured, data-heavy blocks ("Error Code and Parameter Matrices").
+
+Every micro-content unit automatically carries a mandatory metadata payload (e.g., component: authentication, audience: developer, risk_tier: 3). AI crawlers use this metadata schema to automatically fetch, stitch together, and update the exact content blocks needed, reducing text duplication to zero.
+
+# 4. Omnichannel Delivery
+Omnichannel Delivery means moving completely away from the concept of static "pages" on a documentation website. Instead, content is treated as structured, raw data. When a user, an application, or an AI assistant requests information, the delivery engine dynamically queries the database, retrieves the exact semantic chunks needed, and renders them in the optimal format for that specific channel. This approach ensures absolute consistency: whether a user reads a guide on a desktop browser, queries a support chatbot, or views an error message inside the software, they receive the exact same up-to-date answer.
+
+Instead of publishing separate formats manually, a single source file in your Git repository is simultaneously deployed to multiple endpoints via a headless architecture.
 
 ```mermaid
 graph TD
