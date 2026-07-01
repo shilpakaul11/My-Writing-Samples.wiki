@@ -5,27 +5,27 @@ An AI-First Documentation Operating Model completely flips the traditional, manu
 Instead of waiting for an update request, the documentation pipeline is tied directly to engineering infrastructure (GitHub, GitLab, Jira). When an issue is closed or code is merged to a staging branch, the changes act as a direct trigger to the AI system.
 
 # 2. The AI Processing Engine
-**Context Assembly:** AI agents parse the difference in the code payload (git diffs), product requirements document (PRD) notes, and OpenAPI/Swagger specifications.
+* **Context Assembly:** AI agents parse the difference in the code payload (git diffs), product requirements document (PRD) notes, and OpenAPI/Swagger specifications.
 
-**Automated Drafting:** The engine leverages a RAG (Retrieval-Augmented Generation) framework to auto-generate baseline tutorials, release logs, and technical references tailored to the application's current state.
+* **Automated Drafting:** The engine leverages a RAG (Retrieval-Augmented Generation) framework to auto-generate baseline tutorials, release logs, and technical references tailored to the application's current state.
 
 # 3. Human-in-the-Loop (HITL) Governance Matrix
 To scale content generation without introducing technical hallucinations, inaccuracies, or compliance breaks, updates are passed through a strict Content Risk Tiering Gate.
 
-* Tier 1 (Low Risk): Minor wording changes, typos, or button layout renames bypass human review queues. If automated syntax and styling tests pass, updates automatically publish.
+* **Tier 1 (Low Risk):** Minor wording changes, typos, or button layout renames bypass human review queues. If automated syntax and styling tests pass, updates automatically publish.
 
-* Tier 2 (Medium Risk): Standard user task instructions or functional walkthroughs are drafted by AI, but require a technical writer to verify flow clarity, user tone, and accuracy in a staging site.
+* **Tier 2 (Medium Risk):** Standard user task instructions or functional walkthroughs are drafted by AI, but require a technical writer to verify flow clarity, user tone, and accuracy in a staging site.
 
-* Tier 3 (High Risk): Security adjustments, core API specifications, or compliance standards are co-authored. The writing team orchestrates explicit technical sign-offs from senior engineering and product managers.
+* **Tier 3 (High Risk):** Security adjustments, core API specifications, or compliance standards are co-authored. The writing team orchestrates explicit technical sign-offs from senior engineering and product managers.
 
 # 3. Information Architecture & The Micro-Content Model
 Traditional monolithic support pages do not scale well in an AI environment. Content must be decoupled into independent, semantic Micro-Content units:
 
-* Concept: Explains the high-level architecture ("What is the API Gateway?").
+* **Concept:** Explains the high-level architecture ("What is the API Gateway?").
 
-* Task: Step-by-step instructions focused on one exact user target ("How do I provision OAuth tokens?").
+* **Task:** Step-by-step instructions focused on one exact user target ("How do I provision OAuth tokens?").
 
-* Reference: Structured, data-heavy blocks ("Error Code and Parameter Matrices").
+* **Reference:** Structured, data-heavy blocks ("Error Code and Parameter Matrices").
 
 Every micro-content unit automatically carries a mandatory metadata payload (e.g., component: authentication, audience: developer, risk_tier: 3). AI crawlers use this metadata schema to automatically fetch, stitch together, and update the exact content blocks needed, reducing text duplication to zero.
 
@@ -44,7 +44,7 @@ graph TD
     classDef output fill:#EDF7ED,stroke:#38A169,stroke-width:2px,color:#1C4532;
 
     %% 1. Ingestion Layer
-    subgraph Ingestion_Layer ["1. INGESTION LAYER (Engineering Assets)"]
+    subgraph Ingestion_Layer ["1. INGESTION LAYER"]
         A1["Code Commits (GitHub/GitLab)"]
         A2["Jira Epics / PRD Specs"]
         A3["OpenAPI / Swagger Schemas"]
@@ -70,9 +70,9 @@ graph TD
 
     %% 4. Delivery Layer
     subgraph Delivery_Layer ["4. OMNICHANNEL DELIVERY"]
-        D1["Headless Developer Portal <br> API Reference"]
-        D2["Customer Help Center <br> Web Guides"]
-        D3["Vector Database Embeddings <br> In-App AI Chatbot"]
+        D1["Developer Portal <br> API Reference"]
+        D2["Help Center <br> Web Guides"]
+        D3["In-App AI Chatbot"]
     end
     class D1,D2,D3 output;
 
