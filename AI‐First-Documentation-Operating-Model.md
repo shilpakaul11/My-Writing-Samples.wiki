@@ -1,8 +1,3 @@
-# AI-First Documentation Architecture
-
-
-
-# AI‐First Documentation Operating Model
 An AI-First Documentation Operating Model completely flips the traditional, manual documentation pipeline. Instead of technical writers manually interviewing engineers, drafting articles from scratch, and individually tagging files for reuse, AI agents handle the volume execution layer, while humans act as high-value architects, editors, and strategic governors.
 ## 1. The Ingestion Layer
 Instead of waiting for an update request, the documentation pipeline is tied directly to engineering infrastructure (GitHub, GitLab, Jira). When an issue is closed or code is merged to a staging branch, the changes act as a direct trigger to the AI system.
