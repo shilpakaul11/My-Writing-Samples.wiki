@@ -4,7 +4,7 @@ Here is how you build a document for an AI.
 
 ## 1. Structure Over Style
 Humans can guess the meaning of missing words using context. AI cannot. AI needs clear, step-by-step facts.
-* **Structured Formats:** Put your data into structured JSON formats. AI finds data faster in grids than in text.
+* **Structured Formats:** Put your data into structured Markdown format. AI finds data faster in grids than in text.
 * **No Hidden Rules:** Document every operational rule without assuming baseline common knowledge.
 * **Name Things Clearly:** Name files exactly what they are. Give items clear tags.
 
