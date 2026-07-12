@@ -1,0 +1,1 @@
+https://www.24g.com/blog/ai-ready-content-corpus
