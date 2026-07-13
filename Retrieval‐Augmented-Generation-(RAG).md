@@ -15,7 +15,7 @@ Standard implementation architectures are built using a two-part framework:
 
 ### Part 1: The Ingestion & Indexing Pipeline (Data Prep)
 * **Document Parsing:** Files like PDFs, manuals, and internal wikis are extracted into raw text.
-* **Chunking:** Text blocks are split into optimal semantic chunks (typically 200–500 tokens) so the context is focused enough for quick indexing.
+* **Chunking:** Text blocks are split into optimal semantic chunks (typically 200-500 tokens) so the context is focused enough for quick indexing.
 * **Vector Embeddings:** A specialized mathematical embedding model converts those text chunks into multi-dimensional numerical values (vectors) that capture semantic meaning.
 * **Vector Database:** The vectors are stored in specialized indices for rapid mathematical lookup.
 
