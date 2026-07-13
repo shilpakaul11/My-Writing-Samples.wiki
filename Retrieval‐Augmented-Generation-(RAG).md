@@ -29,15 +29,15 @@ Standard implementation architectures are built using a definitive two-part fram
 
 # Retrieval-Augmented Generation (RAG) Process Architecture
 
-### Phase 1: Ingestion & Indexing (Off-Line)
-**What it does:** It processes the split blocks of raw data resulting from the "Text Chunking" stage.
-**Output:** It translates those written phrases into dense arrays of decimal numbers called vectors. These numerical patterns capture the deeper semantic meaning, context, and intent of the document chunks rather than just simple words.
-**Destination:** These translated vector arrays are directly loaded into the Vector Database for spatial storage.
+### Phase 1: Ingestion and Indexing (Off-Line)
+1. **What it does:** It processes the split blocks of raw data resulting from the "Text Chunking" stage.
+1. **Output:** It translates those written phrases into dense arrays of decimal numbers called vectors. These numerical patterns capture the deeper semantic meaning, context, and intent of the document chunks rather than just simple words.
+1. **Destination:** These translated vector arrays are directly loaded into the Vector Database for spatial storage.
 
-### Phase 2: Retrieval & Generation (On-Line)
-**What it does:** When an end-user submits a new question ("User Query"), it passes through the exact same Text Converter at runtime.
-**Output:** The converter converts that live question into a dynamic Query Embedding vector.
-**Destination:** The system uses this newly generated query vector to run a mathematical "Search" lookup against the database, pulling the exact text blocks that are closest in meaning.
+### Phase 2: Retrieval and Generation (On-Line)
+1. **What it does:** When an end-user submits a new question ("User Query"), it passes through the exact same Text Converter at runtime.
+1. **Output:** The converter converts that live question into a dynamic Query Embedding vector.
+1. **Destination:** The system uses this newly generated query vector to run a mathematical "Search" lookup against the database, pulling the exact text blocks that are closest in meaning.
 
 ```mermaid
 graph TB
@@ -47,14 +47,14 @@ graph TB
     classDef db fill:#eff6ff,stroke:#2563eb,stroke-width:2px,color:#1e3a8a;
     classDef llm fill:#fff7ed,stroke:#ea580c,stroke-width:2px,color:#7c2d12;
 
-    subgraph Phase1 [PHASE 1: INGESTION & INDEXING]
+    subgraph Phase1 [PHASE 1: INGESTION and INDEXING]
         A[Data Sources<br>PDFs, Wikis, Manuals]:::offline --> B[Data Prep & Cleaning]:::offline
         B --> C[Text Chunking]:::offline
         C --> D[Text Converter]:::offline
         D --> E[(Vector Database)]:::db
     end
 
-    subgraph Phase2 [PHASE 2: RETRIEVAL & GENERATION]
+    subgraph Phase2 [PHASE 2: RETRIEVAL and GENERATION]
         F[User Query]:::online --> G[Query Converter]:::online
         G --> H[Search]:::online
         E <-->|Vector Match| H
