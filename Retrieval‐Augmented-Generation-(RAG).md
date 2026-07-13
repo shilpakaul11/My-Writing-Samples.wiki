@@ -1,6 +1,6 @@
 # Retrieval-Augmented Generation (RAG)
 
-**Retrieval-Augmented Generation (RAG)** is an architectural pattern that optimizes Large Language Model (LLM) outputs by pulling relevant, authoritative information from an external knowledge base before generating a response. It serves as a bridge connecting a generic model's reasoning capabilities with an organization's secure, up-to-date documentation without the extreme costs of retraining or fine-tuning. 
+**Retrieval-Augmented Generation (RAG)** is an architectural pattern that optimizes Large Language Model (LLM) outputs by pulling relevant, information from an external knowledge base before generating a response. It serves as a bridge connecting a generic model's reasoning capabilities with an organization's secure, up-to-date documentation without retraining or fine-tuning. 
 
 The core infrastructure operates in a four-stage loop:
 
@@ -11,21 +11,21 @@ graph LR
     C --> D[3. Generation<br>LLM Output]
 ```
 
-## The Production RAG Pipeline
+## Production RAG Pipeline
 
-Standard implementation architectures are built using a definitive two-part framework:
+Standard implementation architectures are built using a two-part framework:
 
 ### Part 1: The Ingestion & Indexing Pipeline (Data Prep)
 * **Document Parsing:** Files like PDFs, manuals, and internal wikis are extracted into raw text.
 * **Chunking:** Text blocks are split into optimal semantic chunks (typically 200–500 tokens) so the context is focused enough for quick indexing.
 * **Vector Embeddings:** A specialized mathematical embedding model converts those text chunks into multi-dimensional numerical values (vectors) that capture semantic meaning.
-* **Vector Database:** The vectors are stored in specialized indices (e.g., Pinecone, Qdrant, Milvus) for rapid mathematical lookup.
+* **Vector Database:** The vectors are stored in specialized indices for rapid mathematical lookup.
 
 ### Part 2: The Retrieval & Inference Pipeline (Query Time)
-* **Vectorizing the Query:** A user submits a query, which is immediately transformed into a vector using the exact same embedding model.
+* **Vectorizing the Query:** A user submits a query, which is immediately transformed into a vector using the exact same converter.
 * **Semantic Retrieval:** The system performs a nearest-neighbor search inside the vector database to pull the most conceptually relevant document chunks.
-* **Prompt Augmentation:** The retrieved textual data snippets are injected directly into the LLM's prompt context wrapper along with the user's original question.
-* **Grounded Generation:** The hyper-intelligent LLM uses the newly provided reference facts to draft an accurate, specific response complete with source citations.
+* **Prompt Augmentation:** The retrieved textual data snippets are injected directly into the LLM's prompt context along with the user's original question.
+* **Grounded Generation:** The intelligent LLM uses the newly provided reference facts to draft an accurate, specific response complete with source citations.
 
 # Retrieval-Augmented Generation (RAG) Process Architecture
 
@@ -42,7 +42,7 @@ Standard implementation architectures are built using a definitive two-part fram
 ```mermaid
 graph TB
     %% Define Global Style Archetypes
-    classDef offline fill:#f1f5f9,stroke:#64748b,stroke-width:2px,color:#0f172a;
+    classDef offline fill:#e0f2fe,stroke:#64748b,stroke-width:2px,color:#0f172a;
     classDef online fill:#f0fdf4,stroke:#16a34a,stroke-width:2px,color:#14532d;
     classDef db fill:#eff6ff,stroke:#2563eb,stroke-width:2px,color:#1e3a8a;
     classDef llm fill:#fff7ed,stroke:#ea580c,stroke-width:2px,color:#7c2d12;
