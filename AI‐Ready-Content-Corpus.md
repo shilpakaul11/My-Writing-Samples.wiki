@@ -1,4 +1,4 @@
-For a deeper dive into AI-Ready Content Corpus, which serves as an excellent resource for structuring unorganized files, please visit - https://www.24g.com/blog/ai-ready-content-corpus
+For a deeper dive into AI-Ready Content Corpus, please visit - https://www.24g.com/blog/ai-ready-content-corpus. Thank you 24G for the framework on the four phases of corpus development.
 
 To transform your company's data for Artificial Intelligence, you must build a clean, structured AI-Ready Content Corpus. This means turning messy, scattered files into organized, machine-readable information.
 
@@ -12,7 +12,7 @@ To transform your PDFs and manuals into an AI-ready content corpus, you must con
 
 Follow this checklist to optimize your PDF and manual corpus.
 
-### Phase 1: PDF Extraction and Cleanling
+### Phase 1: PDF Extraction and Cleaning
 * **OCR:** Run Optical Character Recognition on all scanned manuals to convert images into selectable text.
 * **Layout:** Use layout-aware extraction tools to read text in the correct order, especially for multi-column pages.
 * **Strip:** Remove headers, footers, page numbers, and margin notes to prevent them from interrupting sentences.
