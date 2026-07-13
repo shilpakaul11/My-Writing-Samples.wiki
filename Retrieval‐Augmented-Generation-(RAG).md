@@ -1,5 +1,3 @@
-# Retrieval-Augmented Generation (RAG)
-
 **Retrieval-Augmented Generation (RAG)** is an architectural pattern that optimizes Large Language Model (LLM) outputs by pulling relevant, information from an external knowledge base before generating a response. It serves as a bridge connecting a generic model's reasoning capabilities with an organization's secure, up-to-date documentation without retraining or fine-tuning. 
 
 The core infrastructure operates in a four-stage loop:
@@ -27,7 +25,7 @@ Standard implementation architectures are built using a two-part framework:
 * **Prompt Augmentation:** The retrieved textual data snippets are injected directly into the LLM's prompt context along with the user's original question.
 * **Grounded Generation:** The intelligent LLM uses the newly provided reference facts to draft an accurate, specific response complete with source citations.
 
-# Retrieval-Augmented Generation (RAG) Process Architecture
+## Retrieval-Augmented Generation (RAG) Process Architecture
 
 ### Phase 1: Ingestion and Indexing (Off-Line)
 1. **What it does:** It processes the split blocks of raw data resulting from the "Text Chunking" stage.
