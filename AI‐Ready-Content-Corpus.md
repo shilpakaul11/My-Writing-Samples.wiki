@@ -35,3 +35,35 @@ Follow this checklist to optimize your PDF and manual corpus.
 * **Graphics:** Manually write text descriptions (alt-text) for diagrams and flowcharts embedded in the manuals.
 * **Conflicts:** Search for and resolve conflicting instructions between older and newer versions of the same manual.
 
+```mermaid
+graph TD
+    %% Base Styling Definitions
+    classDef phaseStyle fill:#1e1b4b,stroke:#312e81,stroke-width:2px,color:#ffffff,font-weight:bold,font-size:13px;
+    classDef itemStyle fill:#f1f5f9,stroke:#475569,stroke-width:1px,color:#334155,font-size:12px;
+    
+    %% Narrow Process Flow Nodes
+    P1["Phase 1: Extraction & Cleaning"]
+    P1_1["OCR, Layout, Strip, Tables"]
+    
+    P2["Phase 2: Strategic Chunking"]
+    P2_1["Boundaries, Target Size, Overlap, Parent-Child"]
+    
+    P3["Phase 3: Metadata Enrichment"]
+    P3_1["Source, Location, Audience, Keywords"]
+    
+    P4["Phase 4: Accuracy Validation"]
+    P4_1["Glossary, Graphics, Conflicts"]
+
+    %% Sequential Process Connections
+    P1 --> P1_1
+    P1_1 --> P2
+    P2 --> P2_1
+    P2_1 --> P3
+    P3 --> P3_1
+    P3_1 --> P4
+    P4 --> P4_1
+
+    %% Assign Styles
+    class P1,P2,P3,P4 phaseStyle;
+    class P1_1,P2_1,P3_1,P4_1 itemStyle;
+```
