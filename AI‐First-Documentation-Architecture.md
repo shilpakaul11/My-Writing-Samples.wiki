@@ -2,6 +2,39 @@ AI-first documentation architecture is the practice of designing technical conte
 The traditional "Write -> Review -> Publish" model is replaced by a continuous loop powered by a Centralized Knowledge Graph and AI agents.
 Here is how you build a document for an AI.
 
+```mermaid
+  %%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#ffffff', 'edgeLabelBackground':'#ffffff', 'tertiaryColor': '#ffffff'}}}%%
+graph LR
+    %% Base Styling Definitions
+    classDef centerNode fill:#1e1b4b,stroke:#312e81,stroke-width:3px,color:#ffffff,font-weight:bold,font-size:15px;
+    classDef pillarNode fill:#f1f5f9,stroke:#475569,stroke-width:2px,color:#0f172a,font-weight:bold,font-size:13px;
+
+    %% Center Hub
+    Center(("AI-First<br>Documentation<br>Architecture"))
+
+    %% Circular Framework Nodes
+    P1(["1. Structure<br>Over Style"])
+    P2(["2. Anatomy of<br>an AI Page"])
+    P3(["3. The Machine<br>RAG Pipeline"])
+    P4(["4. Core Architectural<br>Pillars"])
+
+    %% Radial Hub Connections
+    Center --- P1
+    Center --- P2
+    Center --- P3
+    Center --- P4
+
+    %% Outer Circular Ring Connections
+    P1 -->|Sequential Layout| P2
+    P2 -->|Modular Building Blocks| P3
+    P3 -->|Vector Embeddings| P4
+    P4 -->|Semantic Graph Loop| P1
+
+    %% Assign Styles
+    class Center centerNode;
+    class P1,P2,P3,P4 pillarNode;
+```
+
 ## 1. Structure Over Style
 Humans can guess the meaning of missing words using context. AI cannot. AI needs clear, step-by-step facts.
 * **Structured Formats:** Put your data into structured Markdown format. AI finds data faster in grids than in text.
