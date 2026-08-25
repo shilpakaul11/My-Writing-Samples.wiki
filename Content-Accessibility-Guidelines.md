@@ -25,7 +25,18 @@ Compliance is still measured across three tiers: **Level A** (minimum), **Level 
 ## Breaking Down the 9 New Criteria
 
 The nine additions target modern web pain points, from complex login screens to cramped mobile buttons.
-┌─────────────────────────────────────────┐│            WCAG 2.2 Updates             │└────────────────────┬────────────────────┘│┌─────────────────────────────┼─────────────────────────────┐▼                             ▼                             ▼[ Level A ]                    [ Level AA ]                 [ Level AAA ]• Consistent Help             • Focus Not Obscured         • Focus Not Obscured (Enhanced)• Redundant Entry             • Dragging Movements         • Focus Appearance• Target Size (Minimum)      • Accessible Authentication (Enhanced)• Accessible Authentication
+
+┌─────────────────────────────────────────┐
+                  │            WCAG 2.2 Updates             │
+                  └────────────────────┬────────────────────┘
+                                       │
+         ┌─────────────────────────────┼─────────────────────────────┐
+         ▼                             ▼                             ▼
+   [ Level A ]                    [ Level AA ]                 [ Level AAA ]
+  • Consistent Help             • Focus Not Obscured         • Focus Not Obscured (Enhanced)
+  • Redundant Entry             • Dragging Movements         • Focus Appearance
+                                • Target Size (Minimum)      • Accessible Authentication (Enhanced)
+                                • Accessible Authentication
 
 ### 1. Level A: Essential Foundations
 
