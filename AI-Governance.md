@@ -12,6 +12,60 @@ An effective governance framework moves past abstract ethics and focuses on four
 * Risk Management
 * Security and Safety
 
+```mermaid
+graph TD
+    %% Base Styling Definitions
+    classDef mainHeader fill:#0f172a,stroke:#1e293b,stroke-width:2px,color:#ffffff,font-weight:bold,font-size:16px;
+    classDef pillarNode fill:#f1f5f9,stroke:#475569,stroke-width:2px,color:#0f172a,font-weight:bold,font-size:14px;
+    classDef leafNode fill:#ffffff,stroke:#0284c7,stroke-width:1.5px,color:#334155,font-size:13px;
+   
+    %% Tree Structure Nodes
+    Root["Technical AI Governance Framework"]
+    
+    %% Pillar 1
+    P1["Data Lineage"]
+    P1_1["<b>Source Tracking:</b><br>Origins, licensing agreements, and usage rights."]
+    P1_2["<b>Data Hygiene:</b><br>Automated pipelines to strip PII, toxicity, and copyright."]
+    
+    %% Pillar 2
+    P2["Transparency & Explainability"]
+    P2_1["<b>Feature Attribution:</b><br>SHAP or LIME to understand input influences."]
+    P2_2["<b>System Prompt Accountability:</b><br>Version control and peer review over prompts/temp."]
+    
+    %% Pillar 3
+    P3["Risk Management"]
+    P3_1["<b>Drift Monitoring:</b><br>Alerts when production data diverges from training."]
+    P3_2["<b>Bias Auditing:</b><br>Automated regression tests across demographic slices."]
+    
+    %% Pillar 4
+    P4["Security & Safety"]
+    P4_1["<b>Adversarial Defense:</b><br>Hardening against injection, poisoning, and inversion."]
+    P4_2["<b>Guardrail Layers:</b><br>Independent validation (NeMo Guardrails, Llama Guard)."]
+
+    %% Connectors
+    Root --> P1
+    Root --> P2
+    Root --> P3
+    Root --> P4
+    
+    P1 --> P1_1
+    P1 --> P1_2
+    
+    P2 --> P2_1
+    P2 --> P2_2
+    
+    P3 --> P3_1
+    P3 --> P3_2
+    
+    P4 --> P4_1
+    P4 --> P4_2
+
+    %% Assign Styles
+    class Root mainHeader;
+    class P1,P2,P3,P4 pillarNode;
+    class P1_1,P1_2,P2_1,P2_2,P3_1,P3_2,P4_1,P4_2 leafNode;
+```
+
 #### Data Lineage
 You cannot govern an AI model without governing its inputs. Teams must meticulously document data ingestion pipelines.
 * **Source Tracking:** Documenting the exact origins, licensing agreements, and usage rights of all training or fine-tuning data.
@@ -45,6 +99,51 @@ Technical governance must align with emerging global laws. Rather than rewriting
 ### 3. Governance as Code
 
 The ultimate proof of AI governance lives in the repository. The "Docs-as-Code" philosophy ensures that compliance documentation evolves alongside the codebase. Engineering teams must generate and maintain three critical artifacts:
+
+```mermaid
+graph TD
+    %% Base Styling Definitions
+    classDef mainHeader fill:#1e1b4b,stroke:#312e81,stroke-width:2px,color:#ffffff,font-weight:bold,font-size:16px;
+    classDef componentNode fill:#f1f5f9,stroke:#475569,stroke-width:2px,color:#0f172a,font-weight:bold,font-size:14px;
+    classDef detailNode fill:#ffffff,stroke:#0284c7,stroke-width:1.5px,color:#334155,font-size:13px;
+    
+    %% Tree Structure Nodes
+    Root["Governance as Code <br> (Docs-as-Code Philosophy)"]
+    
+    %% Component A
+    A["A. Model Cards <br> (Model Version Spec Sheet)"]
+    A1["<b>Intended Uses & Limitations:</b><br>Design scope and unsafe use cases."]
+    A2["<b>Performance Benchmarks:</b><br>Evaluation scores (Accuracy, F1, Latency)."]
+    
+    %% Component B
+    B["B. System Cards <br> (Application Architecture)"]
+    B1["<b>Data Pipelines:</b><br>Data flows, caching, and third-party API calls."]
+    B2["<b>HITL Triggers:</b><br>Thresholds for handing control to human reviewers."]
+    
+    %% Component C
+    C["C. Automated Audit Trails <br> (Production Logs)"]
+    C1["<b>Immutable Logs:</b><br>Cryptographically signed inputs, outputs, prompts, and seeds."]
+    C2["<b>Retraining Records:</b><br>Exact Git hashes of training code and data content IDs."]
+
+    %% Connectors
+    Root --> A
+    Root --> B
+    Root --> C
+    
+    A --> A1
+    A --> A2
+    
+    B --> B1
+    B --> B2
+    
+    C --> C1
+    C --> C2
+
+    %% Assign Styles
+    class Root mainHeader;
+    class A,B,C componentNode;
+    class A1,A2,B1,B2,C1,C2 detailNode;
+```
 
 #### A. Model Cards
 A **Model Card** serves as the spec sheet for a specific model version. It must be written in Markdown, stored in the model repository, and updated with every retraining cycle. It details:
