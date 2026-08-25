@@ -1,4 +1,4 @@
-# Navigating WCAG 2.2: The New Standard for Digital Accessibility
+## Navigating WCAG 2.2: The New Standard for Digital Accessibility
 
 The digital world must be open to everyone, yet millions of users face hidden barriers every day. To address these gaps, the **World Wide Web Consortium (W3C)** officially released the **Web Content Accessibility Guidelines (WCAG) 2.2**. This update expands on WCAG 2.1 by introducing **nine new success criteria** specifically designed to protect users with cognitive disabilities, low vision, and mobility impairments, particularly on mobile devices. 
 
