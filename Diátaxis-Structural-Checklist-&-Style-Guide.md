@@ -66,34 +66,3 @@ When performing a doc audit or peer review, use this rapid-fire test to check if
 | **API Parameter tables** | ❌ Remove it. | ❌ Remove it. |  Keep it. | ❌ Remove it. |
 | **Historical/Design choices** | ❌ Remove it. | ❌ Remove it. | ❌ Remove it. |  Keep it. |
 
-.
-├── .github/
-│   ├── PULL_REQUEST_TEMPLATE/
-│   │   └── docs-compliance.md       # Contains the Diátaxis markdown checklist
-│   └── workflows/
-│       └── docs-ci.yml              # Automated testing (linters, link checkers)
-├── docs/
-│   ├── tutorials/                   # 🎓 Learning-oriented (Linear, beginner paths)
-│   │   ├── getting-started.md
-│   │   └── build-your-first-app.md
-│   ├── how-to/                      # 🛠️ Goal-oriented (Task-focused recipes)
-│   │   ├── authentication/
-│   │   │   └── configure-oauth2.md
-│   │   ├── deployment/
-│   │   │   └── deploy-to-production.md
-│   │   └── manage-webhooks.md
-│   ├── reference/                   # 📊 Information-oriented (Exhaustive, consistent specs)
-│   │   ├── api/
-│   │   │   └── openapi.yaml         # OpenAPI/Swagger specifications
-│   │   ├── cli/
-│   │   │   └── command-line-args.md
-│   │   └── configuration-matrix.md
-│   └── explanation/                 # 🧠 Understanding-oriented (Concepts, architecture)
-│       ├── architecture/
-│       │   ├── system-design.md
-│       │   └── data-flow-diagrams.md
-│       └── security-compliance.md
-├── .markdownlint.json               # Rules enforcing markdown formatting consistency
-├── mkdocs.yml                       # Or docusaurus.config.js / Hugo config.toml
-├── CONTRIBUTING.md                  # Instructions for external/internal contributors
-└── README.md                        # Documentation portal and onboarding overview
