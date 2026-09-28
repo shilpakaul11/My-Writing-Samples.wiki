@@ -7,10 +7,10 @@
 * **Zero Options:** Provides exactly **one linear path** to completion. Omit branching paths, advanced alternatives, or configuration variants entirely.
 
 ### Structural Requirements
-- [ ] **Guaranteed Success:** Restricts the tutorial to a completely controlled, predictable environment so that any reader can reach the end without encountering errors.
-- [ ] **Immediate Time-to-Value:** Starts the very first step immediately without long structural, philosophical, or architectural preambles.
-- [ ] **No Deep Concepts:** Cuts conceptual explanations down to the absolute bare minimum required to complete the immediate step. 
-- [ ] **Concrete Outcomes:** Ensures the reader builds or executes a real, tangible, and visible artifact (e.g., a "Hello World" app or a basic API response).
+* **Guaranteed Success:** Restricts the tutorial to a completely controlled, predictable environment so that any reader can reach the end without encountering errors.
+* **Immediate Time-to-Value:** Starts the very first step immediately without long structural, philosophical, or architectural preambles.
+* **No Deep Concepts:** Cuts conceptual explanations down to the absolute bare minimum required to complete the immediate step. 
+* **Concrete Outcomes:** Ensures the reader builds or executes a real, tangible, and visible artifact (e.g., a "Hello World" app or a basic API response).
 
 ## 2. How-To Guides (Goal-Oriented)
 *Use this checklist for practical recipes designed to help an intermediate or advanced user solve a specific, real-world task.*
